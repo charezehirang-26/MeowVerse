@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- For Android 12 and below -->
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        tools:ignore="ManifestOrder,ScopedStorage" />
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        tools:ignore="ScopedStorage" /> <!-- For Android 13+ -->
+    <uses-permission
+        android:name="android.permission.READ_MEDIA_IMAGES"
+        tools:ignore="SelectedPhotoAccess" /> <!-- Additional permissions for testing -->
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        tools:ignore="ScopedStorage" />
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        tools:ignore="ScopedStorage" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="MeowVerse"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Admin"
+        tools:targetApi="31">
+        <activity
+            android:name=".Chatbot.ChatbotActivity"
+            android:exported="false" />
+        <activity
+            android:name=".layout_user_profile"
+            android:exported="false" />
+        <activity
+            android:name=".parentCreateProfile"
+            android:exported="false" />
+        <activity
+            android:name=".vetCreateNew"
+            android:exported="false" />
+        <activity
+            android:name=".vetEnter"
+            android:exported="false" />
+        <activity
+            android:name=".vetLogin"
+            android:exported="false" />
+        <activity
+            android:name=".vetCreateProfile"
+            android:exported="false" />
+        <activity
+            android:name=".vetProfile"
+            android:exported="false" />
+        <activity
+            android:name=".vetNotif"
+            android:exported="false" />
+        <activity
+            android:name=".vetExplore"
+            android:exported="false" />
+        <activity
+            android:name=".vetCalendar"
+            android:exported="false" />
+        <activity
+            android:name=".switchAccount"
+            android:exported="false" />
+        <activity
+            android:name=".createCatsprofile"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity8"
+            android:exported="false" />
+        <activity
+            android:name=".AppointmentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CalendarActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Care_Guide_Screen"
+            android:exported="false" />
+        <activity
+            android:name=".CatbotActivity"
+            android:exported="false" />
+        <activity
+            android:name=".catprofileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ConversationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ExploreScreen"
+            android:exported="false" />
+        <activity
+            android:name=".feedbackActivity"
+            android:exported="false" />
+        <activity
+            android:name=".location_screen"
+            android:exported="false" />
+        <activity
+            android:name=".MeowSpace_Screen"
+            android:exported="false" />
+        <activity
+            android:name=".AddFriendsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AddPostActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ForgotPasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ChangePasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SimpleSignupActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MeowssengerActivity"
+            android:exported="false" />
+        <activity
+            android:name=".NearbyActivity"
+            android:exported="false" />
+        <activity
+            android:name=".notificationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".profileActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Admin" />
+        <activity
+            android:name=".MainActivity7"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity5"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity4"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity3"
+            android:exported="false" />
+        <activity
+            android:name=".enter"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CustomerServiceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity2"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts" />
+    </application>
+
+</manifest>

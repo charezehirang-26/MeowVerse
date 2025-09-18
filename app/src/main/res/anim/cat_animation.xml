@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:duration="1500"
+    android:interpolator="@android:interpolator/decelerate_quint">
+
+    <!-- Fade in animation -->
+    <alpha
+        android:fromAlpha="0.0"
+        android:toAlpha="1.0"
+        android:duration="1200" />
+
+    <!-- Slide up animation -->
+    <translate
+        android:fromYDelta="50dp"
+        android:toYDelta="0dp"
+        android:duration="1500" />
+
+    <!-- Slight scale animation for bounce effect -->
+    <scale
+        android:fromXScale="0.9"
+        android:toXScale="1.0"
+        android:fromYScale="0.9"
+        android:toYScale="1.0"
+        android:pivotX="50%"
+        android:pivotY="50%"
+        android:duration="1000" />
+
+</set>

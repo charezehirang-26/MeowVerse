@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:id="@+id/main"
+    android:background="@drawable/img_background"
+    tools:context=".CatbotActivity">
+
+    <!-- Top Curved Background -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Back Arrow -->
+        <ImageView
+            android:id="@+id/btnback"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/arrow"
+            android:layout_gravity="start"
+            android:layout_marginBottom="8dp" />
+
+    </LinearLayout>
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CatBot"
+        android:textStyle="bold"
+        android:textSize="25sp"
+        android:textColor="#000000"
+        android:layout_gravity="center"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="8dp" />
+
+
+
+    <!-- Disclaimer Box -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="16dp"
+        android:background="#EDD3B4"
+        android:backgroundTint="#EDD3B4"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Disclaimer Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="12dp"
+            android:text="Disclaimer"
+            android:textColor="#000000"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:autoLink="none"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:text="CatBot is an AI designed to provide fun and informative interactions about cats. It cannot experience emotions or form relationships like a real cat. Responses may not always be accurate, so please consult professionals for veterinary care, training, or expert advice."
+            android:textColor="#000"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <!-- Ask CatBot Button -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/rounded_card"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center">
+
+        <TextView
+            android:elevation="5dp"
+            android:id="@+id/btnAskCatBot"
+            android:layout_width="200dp"
+            android:layout_height="50dp"
+            android:background="@drawable/circle_bg2"
+            android:gravity="center"
+            android:text="Ask CatBot"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:text="Click the button above to interact with CatBot and get answers to your cat-related questions!"
+            android:textColor="#666666"
+            android:textSize="14sp" />
+
+            </LinearLayout>
+
+</LinearLayout>

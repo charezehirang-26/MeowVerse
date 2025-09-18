@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:interpolator="@android:interpolator/linear">
+
+    <!-- Translate animation: move from top to bottom, stopping at NEXT button -->
+    <translate
+        android:fromYDelta="-100dp"
+        android:toYDelta="600dp"
+        android:duration="3000"
+        android:repeatCount="infinite"
+        android:repeatMode="restart" />
+
+    <!-- Fade-out while falling -->
+    <alpha
+        android:fromAlpha="1.0"
+        android:toAlpha="0.0"
+        android:duration="3000"
+        android:repeatCount="infinite"
+        android:repeatMode="restart" />
+
+</set>

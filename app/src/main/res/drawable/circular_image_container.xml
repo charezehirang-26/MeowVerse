@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background circle -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#E0E0E0" />
+            <stroke
+                android:width="3dp"
+                android:color="#CCCCCC" />
+        </shape>
+    </item>
+</layer-list>

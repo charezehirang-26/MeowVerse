@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="8dp"
+    android:layout_marginHorizontal="4dp"
+    android:background="?android:attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true">
+
+    <!-- Circular Profile Container -->
+    <FrameLayout
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginBottom="4dp">
+
+        <!-- Circular Background -->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/circle_shape"
+            android:background="@drawable/circle_bg"/>
+
+        <!-- Profile Image -->
+        <ImageView
+            android:id="@+id/friend_profile_image"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/prof"
+            android:background="@drawable/circular_image_background"
+            android:scaleType="centerCrop"
+            android:clipToOutline="true"
+            android:padding="4dp"/>
+
+        <!-- Add Button Overlay -->
+        <ImageView
+            android:id="@+id/add_button"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_gravity="bottom|end"
+            android:src="@drawable/ic_add"
+            android:background="@drawable/add_button_bg"
+            android:padding="2dp"
+            android:scaleType="centerInside"
+            android:tint="#FFFFFF"/>
+
+    </FrameLayout>
+
+    <!-- Username -->
+    <TextView
+        android:id="@+id/friend_username"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Username"
+        android:textSize="11sp"
+        android:textColor="#333333"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:layout_marginTop="4dp"/>
+
+</LinearLayout>

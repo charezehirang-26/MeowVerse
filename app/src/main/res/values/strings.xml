@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Admin</string>
+    <string name="username_placeholder">Username</string>
+    <string name="enter_cat_breed_name">Enter cat breed name…</string>
+    <string name="search_icon">Search Icon</string>
+    <string name="generate_button">Generate Button</string>
+    <string name="basic_information">Basic Information</string>
+    <string name="personality_and_care">Personality &amp; Care</string>
+    <string name="health_and_diet">Health &amp; Diet</string>
+    <string name="care_tips">Care Tips</string>
+    
+    <!-- Customer Service Categories -->
+    <string name="category_general">General Inquiry</string>
+    <string name="category_technical">Technical Support</string>
+    <string name="category_billing">Billing Question</string>
+    <string name="category_feature">Feature Request</string>
+    <string name="category_bug">Bug Report</string>
+    <string name="category_account">Account Issue</string>
+</resources>

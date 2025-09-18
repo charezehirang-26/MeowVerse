@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "680127992622",
+    "project_id": "meowversedb-b97ce",
+    "storage_bucket": "meowversedb-b97ce.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:680127992622:android:7fd8bf709bf0d969f0e0bf",
+        "android_client_info": {
+          "package_name": "com.example.admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADYM4KP0rWKgcRWHv8wOED-0pwvuGP_5A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
